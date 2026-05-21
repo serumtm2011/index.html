@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- CONFIGURACIÓN -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>T.M Serum de Pestañas</title>
+    <meta name="description" content="Pestañas más largas, fuertes y hermosas con T.M Serum de Pestañas">
+
+    <!-- FUENTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link rel="stylesheet" href="https://www.instagram.com/?hl=es">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:'Poppins', sans-serif;
+            background:#fff7fb;
+            color:#333;
+        }
+
+        /* BARRA SUPERIOR */
+
+        .top-bar{
+            background:#ffd6e7;
+            padding:10px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            font-size:14px;
+        }
+
+        .social i{
+            margin-left:15px;
+            cursor:pointer;
+        }
+
+        /* HEADER */
+
+        header{
+            background:white;
+            padding:20px 8%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            box-shadow:0 2px 10px rgba(0,0,0,0.05);
+            position:sticky;
+            top:0;
+            z-index:100;
+        }
+
+        .logo{
+            display:flex;
+            align-items:center;
+            gap:15px;
+        }
+
+        .logo img{
+            width:90px;
+        }
+
+        .logo h1{
+            font-size:22px;
+            font-family:'Playfair Display', serif;
+            color:#ff5c9a;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:35px;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#333;
+            font-weight:500;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ff5c9a;
+        }
+
+        /* HERO */
+
+        .hero{
+            min-height:90vh;
+            background:linear-gradient(to right,#ffe7f1,#fff7fb);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:60px 8%;
+            gap:60px;
+            flex-wrap:wrap;
+        }
+
+        .hero-image img{
+            width:500px;
+            max-width:100%;
+            border-radius:20px;
+        }
+
+        .hero-text{
+            max-width:500px;
+        }
+
+        .hero-text h2{
+            font-size:65px;
+            font-family:'Playfair Display', serif;
+            line-height:1.1;
+            margin-bottom:20px;
+        }
+
+        .hero-text span{
+            color:#ff5c9a;
+            font-family:'Great Vibes', cursive;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            line-height:1.8;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:16px 35px;
+            background:#ff5c9a;
+            color:white;
+            border-radius:40px;
+            text-decoration:none;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#e64987;
+            transform:translateY(-3px);
+        }
+
+        /* BENEFICIOS */
+
+        .benefits{
+            padding:80px 8%;
+            background:white;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .section-title h2{
+            font-size:45px;
+            font-family:'Playfair Display', serif;
+        }
+
+        .section-title span{
+            color:#ff5c9a;
+        }
+
+        .benefit-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:30px;
+        }
+
+        .benefit-card{
+            background:#fff2f7;
+            padding:35px;
+            border-radius:20px;
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .benefit-card:hover{
+            transform:translateY(-10px);
+        }
+
+        .benefit-card i{
+            font-size:40px;
+            color:#ff5c9a;
+            margin-bottom:20px;
+        }
+
+        .benefit-card h3{
+            margin-bottom:15px;
+        }
+
+        /* PRODUCTO */
+
+        .product{
+            padding:100px 8%;
+            display:flex;
+            align-items:center;
+            gap:60px;
+            flex-wrap:wrap;
+            background:#fff7fb;
+        }
+
+        .product img{
+            width:450px;
+            max-width:100%;
+            border-radius:20px;
+        }
+
+        .product-text{
+            flex:1;
+        }
+
+        .product-text h2{
+            font-size:50px;
+            font-family:'Playfair Display', serif;
+            margin-bottom:20px;
+        }
+
+        .product-text p{
+            line-height:1.9;
+            margin-bottom:25px;
+        }
+
+        .product-text ul{
+            margin-bottom:30px;
+        }
+
+        .product-text li{
+            margin-bottom:12px;
+        }
+
+        /* TESTIMONIOS */
+
+        .testimonials{
+            padding:100px 8%;
+            background:white;
+        }
+
+        .testimonial-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:30px;
+        }
+
+        .testimonial{
+            background:#fff2f7;
+            padding:30px;
+            border-radius:20px;
+        }
+
+        .testimonial p{
+            line-height:1.8;
+            margin-bottom:20px;
+        }
+
+        .stars{
+            color:#ff5c9a;
+            margin-bottom:15px;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:#ffd6e7;
+            padding:50px 8%;
+        }
+
+        .footer-container{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:40px;
+        }
+
+        footer h3{
+            margin-bottom:20px;
+        }
+
+        footer ul{
+            list-style:none;
+        }
+
+        footer li{
+            margin-bottom:10px;
+        }
+
+        footer a{
+            text-decoration:none;
+            color:#333;
+        }
+
+        .copyright{
+            text-align:center;
+            margin-top:40px;
+            padding-top:20px;
+            border-top:1px solid rgba(0,0,0,0.1);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:900px){
+
+            header{
+                flex-direction:column;
+                gap:20px;
+            }
+
+            nav ul{
+                flex-wrap:wrap;
+                justify-content:center;
+            }
+
+            .hero-text h2{
+                font-size:45px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR -->
+
+    <div class="top-bar">
+        <p>✨ Belleza que nace desde la raíz</p>
+
+        <div class="social">
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-tiktok"></i>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+            <img src="logo.jpeg" alt="Logo T.M Serum">
+            <h1>T.M Serum</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Beneficios</a></li>
+                <li><a href="#">Testimonios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-image">
+            <img src="serum.jpeg" alt="T.M Serum de Pestañas">
+        </div>
+
+        <div class="hero-text">
+
+            <h2>
+                Pestañas más largas,
+                fuertes y <span>hermosas</span>
+            </h2>
+
+            <p>
+                Descubre el poder de T.M Serum de Pestañas.
+                Fórmula avanzada para fortalecer, hidratar y estimular
+                el crecimiento natural de tus pestañas.
+            </p>
+
+            <a href="#" class="btn">
+                Comprar Ahora
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- BENEFICIOS -->
+
+    <section class="benefits">
+
+        <div class="section-title">
+            <h2>Nuestros <span>Beneficios</span></h2>
+        </div>
+
+        <div class="benefit-container">
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-eye"></i>
+                <h3>Fortalece</h3>
+                <p>Nutre profundamente desde la raíz.</p>
+            </div>
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Estimula</h3>
+                <p>Ayuda al crecimiento natural.</p>
+            </div>
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-droplet"></i>
+                <h3>Hidrata</h3>
+                <p>Evita pestañas secas y débiles.</p>
+            </div>
+
+            <div class="benefit-card">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Resultados</h3>
+                <p>Pestañas más densas y hermosas.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTO -->
+
+    <section class="product">
+
+        <img src="logo.jpeg" alt="logo.jpeg">
+
+        <div class="product-text">
+
+            <h2>Belleza que se nota</h2>
+
+            <p>
+                T.M Serum de Pestañas está elaborado con ingredientes
+                de alta calidad que ayudan a fortalecer, alargar y cuidar
+                tus pestañas diariamente.
+            </p>
+
+            <ul>
+                <li>✔ Fácil aplicación</li>
+                <li>✔ Fórmula ligera</li>
+                <li>✔ Uso diario</li>
+                <li>✔ Ideal para todo tipo de piel</li>
+            </ul>
+
+            <a href="#" class="btn">
+                Conoce Más
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- TESTIMONIOS -->
+
+    <section class="testimonials">
+
+        <div class="section-title">
+            <h2>Ellas aman <span>T.M Serum</span></h2>
+        </div>
+
+        <div class="testimonial-container">
+
+            <div class="testimonial">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “Mis pestañas ahora están mucho más fuertes y largas.
+                    Lo amo.”
+                </p>
+
+                <strong>- Andrea G.</strong>
+
+            </div>
+
+            <div class="testimonial">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “Resultados visibles en pocas semanas.
+                    Súper recomendado.”
+                </p>
+
+                <strong>- Mariana P.</strong>
+
+            </div>
+
+            <div class="testimonial">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    “No irrita y deja mis pestañas hermosas.”
+                </p>
+
+                <strong>- Valeria R.</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h3>T.M Serum</h3>
+                <p>
+                    Pestañas más fuertes, largas y saludables.
+                </p>
+            </div>
+
+            <div>
+                <h3>Enlaces</h3>
+
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Productos</a></li>
+                    <li><a href="#">Beneficios</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contacto</h3>
+
+                <ul>
+                    <li>📱 +57 301 5937137</li>
+                    <li>📧 talianasanchez20@gmail.com</li>
+                    <li>📍 Colombia</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 T.M Serum de Pestañas | Todos los derechos reservados
+        </div>
+
+    </footer>
+
+</body>
+</html>
